@@ -33,10 +33,14 @@ npm install
 npm run dev
 
 ### Backend Setup
-Bash
+```bash
 # Install Python dependencies
 pip install -r requirements.txt
 
 # Run migrations and start the server
 python manage.py migrate
 python manage.py runserver
+```
+
+## Author
+- **Ghada Touil**
