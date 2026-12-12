@@ -20,27 +20,24 @@
 
 ## Getting Started (Local Setup)
 
-### Prerequisites
+**Prerequisites**
 - Node.js (v18+)
 - Python (3.10+)
 
-### Frontend Setup
+**Frontend Setup**
+
 ```bash
-# Install dependencies
 npm install
-
-# Run the development server
 npm run dev
+```
 
-### Backend Setup
+**Backend Setup**
+
 ```bash
-# Install Python dependencies
 pip install -r requirements.txt
-
-# Run migrations and start the server
 python manage.py migrate
 python manage.py runserver
 ```
 
 ## Author
-- **Ghada Touil**
+- **Ghada Touil** 
